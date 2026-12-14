@@ -1,0 +1,6 @@
+{
+  "name": "VeriSQL",
+  "description": "Natural-language-to-SQL assistant with a 40-question execution accuracy benchmark, SQL AST sandboxing, read-only SQLite enforcement, and refusal audit log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
